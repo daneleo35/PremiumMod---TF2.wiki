@@ -4,6 +4,7 @@
 - [Installation](Installation)
 - [How it works](How-It-Works)
 - [Player guide](Player-Guide)
+- [In-game menus](In-Game-Menus)
 - [Commands](Commands)
 - [Configuration](Configuration)
 - [All settings](Configuration-Reference)
