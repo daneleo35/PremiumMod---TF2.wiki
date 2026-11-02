@@ -77,7 +77,7 @@ Edit offers in `addons/sourcemod/configs/premium_shop.cfg`. Add any of these opt
 "discount_percent" "0"
 ```
 
-Times are Unix timestamps in UTC: whole seconds since 1 January 1970. `0` means no boundary. An offer is available at its start time and stops at its end time. A discount must have a positive `sale_until`; change the percentage from `0` to 1–99. Discounts round up to whole points, with a minimum price of one point. The offer's ordinary `price` is still its base price.
+Times are Unix timestamps in UTC. An offer is available at its start time and stops at its end time. A discount must have a positive `sale_until`; change the percentage from `0` to 1–99. Discounts round up to whole points, with a minimum price of one point. The offer's ordinary `price` is still its base price.
 
 For example, these sale times mean **1–8 December 2026, midnight UTC**, with 25% off:
 
