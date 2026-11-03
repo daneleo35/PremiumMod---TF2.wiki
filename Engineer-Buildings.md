@@ -49,7 +49,7 @@ The plugin makes the normal build menu allow another building when you have room
 
 RC17 corrects a client-side block that prevented extra dispensers and teleporters from being selected. Existing eligible utility buildings are temporarily hidden from their owner while the build-selection PDA is open. They are shown again when you select a blueprint or close the menu. Other players keep seeing them, and their real ownership, direction and server behaviour stay unchanged. The shared six-building limit still applies.
 
-Hauling, friendly upgrades and teleporter pairing still need checking on a real server, especially with custom maps or other plugins. See the [server test plan](https://github.com/daneleo35/PremiumMod---TF2/blob/main/docs/RC10_SERVER_TEST.md) and [testing guide](Development-and-Testing).
+Hauling, friendly upgrades and teleporter pairing still need checking on a real server, especially with custom maps or other plugins. See the [testing guide](Development-and-Testing).
 
 [Configuration](Configuration) · [Features](Features) · [Home](Home)
 

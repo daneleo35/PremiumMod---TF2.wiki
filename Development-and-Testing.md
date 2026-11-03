@@ -32,7 +32,7 @@ The RC13 validation baseline is **2,943 SourcePawn assertions and 60 Python chec
 
 **Not exercised by that suite:** a running TF2 server on either OS, real MySQL, native SourceMod disk failure/replacement handling or callback interruption/recovery. The automated checks and live-server checks cover different parts of the plugin.
 
-RC14 adds the [in-game menus](In-Game-Menus), 49 SourcePawn checks for menu safety/formatting and three Python checks for catalog coverage, admin routing and purchase confirmation. The combined suite contains 2,992 SourcePawn assertions and 63 Python checks. The detailed menu acceptance sequence is in [RC14_SERVER_TEST.md](https://github.com/daneleo35/PremiumMod---TF2/blob/main/docs/RC14_SERVER_TEST.md).
+RC14 adds the [in-game menus](In-Game-Menus), 49 SourcePawn checks for menu safety/formatting and three Python checks for catalog coverage, admin routing and purchase confirmation. The combined suite contains 2,992 SourcePawn assertions and 63 Python checks.
 
 ## Server acceptance checklist
 
@@ -47,7 +47,7 @@ Use a private test server and at least one ordinary non-Premium account. Back up
 7. Economy earning eligibility, confirmations, insufficient funds, renewal, bought-trial lifetime limits, reconnect/offline expiry and separate switches.
 8. In a disposable backed-up environment, exercise restart/replay and DB outage recovery; test real MySQL independently if deployed.
 
-Detailed acceptance plans: [base](https://github.com/daneleo35/PremiumMod---TF2/blob/main/docs/SERVER_TEST.md), [RC10 building expansion](https://github.com/daneleo35/PremiumMod---TF2/blob/main/docs/RC10_SERVER_TEST.md), [RC11 native upgrade protection](https://github.com/daneleo35/PremiumMod---TF2/blob/main/docs/RC11_SERVER_TEST.md), [RC12 access grants](https://github.com/daneleo35/PremiumMod---TF2/blob/main/docs/RC12_SERVER_TEST.md), [RC13 economy](https://github.com/daneleo35/PremiumMod---TF2/blob/main/docs/RC13_SERVER_TEST.md). Historical notes may describe intermediate implementations; current Wiki pages and source define current behaviour.
+Current behaviour, setup and usage are maintained in this Wiki. Historical development notes are retained in the repository history.
 
 ## Source layout
 
@@ -60,7 +60,6 @@ Detailed acceptance plans: [base](https://github.com/daneleo35/PremiumMod---TF2/
 | `translations/` | SourceMod phrase file |
 | `tests/` | SourcePawn harnesses and Python integration/artifact checks |
 | `tools/config_layout.py` | Main config organization; values come from SourcePawn |
-| `docs/wiki/` | Repository copy of this Wiki |
 
 Keep third-party licensing/attribution in [THIRD-PARTY.txt](https://github.com/daneleo35/PremiumMod---TF2/blob/main/THIRD-PARTY.txt) and the project [license](https://github.com/daneleo35/PremiumMod---TF2/blob/main/LICENSE.txt). Source-only Git history should not contain downloaded dependencies, server credentials or live player databases/outboxes.
 
