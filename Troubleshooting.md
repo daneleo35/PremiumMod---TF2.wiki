@@ -60,6 +60,6 @@ Main cfg: run `exec sourcemod/premium_rebuilt.cfg`, then `sm_prem_reload`. Compa
 
 ## Reporting a reproducible issue
 
-Include version, server OS, SourceMod/TF2Attributes versions, exact weapon/class/map, relevant config snippets, diagnostics and a short sequence with expected versus actual behaviour. Attach the relevant error-log excerpt. Remove passwords and private database credentials. Use the repository [issue tracker](https://github.com/daneleo35/PremiumMod---TF2/issues).
+Include version, server OS, SourceMod/TF2Attributes versions, exact weapon/class/map, relevant config snippets, diagnostics and a short sequence with expected versus actual behaviour. Attach the relevant error-log excerpt. [issue tracker](https://github.com/daneleo35/PremiumMod---TF2/issues).
 
 [Commands](Commands) · [Server testing](Development-and-Testing) · [Home](Home)
