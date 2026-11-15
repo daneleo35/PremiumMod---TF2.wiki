@@ -8,6 +8,8 @@ For a normal install, no. Leave `premium_use_mysql "0"` and the plugin uses Sour
 
 If you want to use a separate database, set up an entry in SourceMod's `databases.cfg`, then choose it with `premium_use_mysql "1"` and `premium_database`. The [example file](https://github.com/daneleo35/PremiumMod---TF2/blob/main/configs/premium-databases.example.txt) shows the layout. Keep passwords private. MySQL points tables must use InnoDB.
 
+For a store that needs to grant Premium after payment, see the database and server console options. [Payment automation](Payment-Automation)
+
 ## What should I back up?
 
 Stop the server first so nothing changes halfway through the backup. Keep these together:

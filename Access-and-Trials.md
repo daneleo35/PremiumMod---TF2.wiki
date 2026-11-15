@@ -13,6 +13,8 @@ sm_premremuser "STEAM_1:0:123456"
 
 Removing database membership removes only that source. Flags or an unexpired trial can still make the user a member. Use a clean ordinary account when testing who gets access; root accounts generally pass SourceMod permission checks.
 
+For store purchases, see how to verify payments and grant membership automatically. [Payment automation](Payment-Automation)
+
 ## Individual access without membership
 
 Use `premium_features.cfg` or server/admin commands:

@@ -17,6 +17,7 @@ This guide covers **3.0.0-rc21**.
 | Look up player and admin commands | [Commands](Commands) |
 | Change the settings | [Configuration](Configuration) |
 | Give free features or set up trials | [Access and trials](Access-and-Trials) |
+| Grant Premium after a payment | [Payment automation](Payment-Automation) |
 | Set up points and shop prices | [Points and shop](Points-and-Shop) |
 | See the full feature list | [Features](Features) |
 | Set up extra Engineer buildings | [Engineer buildings](Engineer-Buildings) |

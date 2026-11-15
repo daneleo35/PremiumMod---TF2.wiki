@@ -9,6 +9,7 @@
 - [Configuration](Configuration)
 - [All settings](Configuration-Reference)
 - [Access and trials](Access-and-Trials)
+- [Payment automation](Payment-Automation)
 - [Points and shop](Points-and-Shop)
 - [Features](Features)
 - [Engineer buildings](Engineer-Buildings)
